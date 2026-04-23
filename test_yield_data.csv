@@ -1,0 +1,11 @@
+Region,Soil_Type,Crop,Rainfall_mm,Temperature_Celsius,Fertilizer_Used,Irrigation_Used,Weather_Condition,Days_to_Harvest
+North,Loam,Wheat,450,25,1,1,Sunny,120
+South,Clay,Rice,600,28,1,1,Rainy,150
+East,Sandy,Maize,350,22,0,1,Cloudy,100
+West,Loam,Barley,500,26,1,0,Sunny,130
+North,Silt,Soybean,550,24,1,1,Sunny,140
+South,Peaty,Cotton,800,30,1,1,Rainy,180
+East,Chalky,Wheat,300,20,0,0,Cloudy,110
+West,Clay,Rice,700,27,1,1,Sunny,160
+North,Sandy,Maize,400,23,1,0,Rainy,115
+South,Loam,Barley,480,25,1,1,Cloudy,125
